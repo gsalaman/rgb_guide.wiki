@@ -1,4 +1,4 @@
-# RGB Guide
+# RGB Guide --- _**WORK IN PROGRESS**_
 So you've got a bunch of RGB lights that you want to control.  Here's "Glenn's Random Thoughts" on what you can do with which pieces of hardware.
 
 ## Single Strip RGBs
