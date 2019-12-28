@@ -1,0 +1,21 @@
+# RGB Guide
+So you've got a bunch of RGB lights that you want to control.  Here's "Glenn's Random Thoughts" on what you can do with which pieces of hardware.
+
+## Single Strip RGBs
+Includes strips and rings
+
+Dual ring as a primer...uses C and an Arduino Uno.  Good libraries via FastLED.
+
+Smaller footprint:  use a Tiny.  Have to do the Adafruit_neopixel library to fit in memory...fewer primatives.
+
+Don't have python control (yet) via RPi...
+
+## Matrixes
+
+### Arduino-based
+Architecture:  GFX library on top of HW-specific library.
+32x32s --> hw connection
+Flex matrix
+
+### RPi based
+Python libraries
